@@ -1,0 +1,10 @@
+:::writing{variant="document" id="58121"}
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+flask
+:::
