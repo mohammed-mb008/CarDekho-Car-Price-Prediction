@@ -1,0 +1,36 @@
+:::writing{variant="document" id="58122"}
+Model Name: CarDekho Used Car Price Prediction
+
+Project Type: Machine Learning - Regression
+
+Dataset: CarDekho Used Car Dataset
+
+Algorithms Used:
+1. Linear Regression
+2. Decision Tree Regressor
+3. Random Forest Regressor
+
+Model Optimization:
+RandomizedSearchCV
+
+Evaluation Metrics:
+1. Mean Absolute Error (MAE)
+2. Root Mean Squared Error (RMSE)
+3. R2 Score
+
+Preprocessing:
+1. Missing Value Handling
+2. Duplicate Removal
+3. Categorical Data Encoding
+4. Numerical Data Imputation
+5. Feature Selection
+
+Model Serialization:
+Pickle (.pkl)
+
+Target Variable:
+selling_price
+
+Prediction:
+Used Car Selling Price Estimation
+:::
